@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6q0182/J/v1
+canonical_location: https://kanripo.org/bkk/KR6q0182/J/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 道餘錄
+  identifiers:
+    krp: KR6q0182
+    cbeta: J20nB091
+    cbeta_old_id: J20nB091
+    authorityid: CA0000739
+    json_key: JB091
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J20/J20nB091.xml
+    old_id: J20nB091
+  edition:
+    short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0182_000-J.yaml, hash: 'sha256:00a3fb2193bcae5716b9390615816651451fd900e73a0f352fbc83dd2aaeaf2e'}
+  - {seq: 1, filename: KR6q0182_001-J.yaml, hash: 'sha256:06d02595613f7b726e1c4d1eb4596888ead96a0d4879e4591449ae5b7d44a28b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0182_000-J.markers.yaml, hash: 'sha256:bb138c5fa3f5d08cab4e0d031b61110a250ead9da32fe7baad4c83113eb167ed'}
+  - {seq: 1, role: markers, filename: assets/KR6q0182_001-J.markers.yaml, hash: 'sha256:ec4ac3d48191d845a52fb171a53a60becacee8ac21b5af4abf00b4351922e1fa'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0182_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0182_J_000-mulu-2
+    span:
+    - front
+    - 352
+    - 352
+  label: 道餘錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0182_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 11582
+  label: 道餘錄
+  type: juan
+  level: 1
+hash: sha256:2a38e4890909a3d6d9b7710a2c60e4f780b3dae8c4f4a45b5d5f991aa83eaf2e
