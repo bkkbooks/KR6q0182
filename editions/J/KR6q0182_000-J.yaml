@@ -1,14 +1,11 @@
 canonical_identifier: bkk:krp/KR6q0182/j/v1/juan/0
 seq: 0
-front:
+body:
   text: 道餘錄序余曩為僧時值元季兵亂年近三十從愚庵及和尚于徑山習禪學暇則披閱內外典籍以資才識因觀河南二程先生遺書及新安晦庵朱先生語錄三先生皆生趙宋傳聖人千載不傳之學可謂間世之英傑為世之真儒也三先生因輔名教惟以攘斥佛老為心太史公曰世之學老子者則絀儒學儒學亦絀老子道不同不相為謀古今共然奚足怪乎三先生既為斯文宗主後學之師範雖曰攘斥佛老必當據理至公無私則人心服焉三先生因不多探佛書不知佛之底蘊一以私意出邪詖之辭枉抑太過世之人心亦多不平況宗其學者哉二程先生遺書中有二十八條晦庵朱先生語錄中有二十一條極為謬誕余不揣乃為逐條據理一一剖析豈敢言與三先生辯也不得已也亦非佞於佛也稿成藏於巾笥有年今冬十月余自公退因檢故紙得此稿即淨寫成帙目曰道餘錄置之几案間士君子有過余覽是錄者知我罪我其在茲乎永樂十年歲在壬辰冬十一月長至日逃虛子序
   hash: sha256:90e716d8933ed2076c5a7eb1ca43a79caf6b97e567dcf8194e34cad7ff2efeff
   markers:
   - {type: 序, offset: 0, content: 序, id: KR6q0182_J_000-mulu-1, level: '1'}
   - {type: 其他, offset: 352, content: 道餘錄, id: KR6q0182_J_000-mulu-2, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 道餘錄
   edition:
@@ -17,4 +14,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J20/J20nB091.xml
     old_id: J20nB091
-hash: sha256:00a3fb2193bcae5716b9390615816651451fd900e73a0f352fbc83dd2aaeaf2e
+hash: sha256:2df5c8a9bf71f2f013479ce1c47d5ffef72fae44a1bb0f1970f9734b75a83443

@@ -19,17 +19,17 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0182_000-J.yaml, hash: 'sha256:00a3fb2193bcae5716b9390615816651451fd900e73a0f352fbc83dd2aaeaf2e'}
+  - {seq: 0, filename: KR6q0182_000-J.yaml, hash: 'sha256:2df5c8a9bf71f2f013479ce1c47d5ffef72fae44a1bb0f1970f9734b75a83443'}
   - {seq: 1, filename: KR6q0182_001-J.yaml, hash: 'sha256:06d02595613f7b726e1c4d1eb4596888ead96a0d4879e4591449ae5b7d44a28b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0182_000-J.markers.yaml, hash: 'sha256:bb138c5fa3f5d08cab4e0d031b61110a250ead9da32fe7baad4c83113eb167ed'}
+  - {seq: 0, role: markers, filename: assets/KR6q0182_000-J.markers.yaml, hash: 'sha256:d5bb76170c2dd16a604a7dae9262dba16a2088b20f7f026c593410c68ac6324b'}
   - {seq: 1, role: markers, filename: assets/KR6q0182_001-J.markers.yaml, hash: 'sha256:ec4ac3d48191d845a52fb171a53a60becacee8ac21b5af4abf00b4351922e1fa'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0182_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0182_J_000-mulu-2
     span:
-    - front
+    - body
     - 352
     - 352
   label: 道餘錄
@@ -55,4 +55,4 @@ table_of_contents:
   label: 道餘錄
   type: juan
   level: 1
-hash: sha256:2a38e4890909a3d6d9b7710a2c60e4f780b3dae8c4f4a45b5d5f991aa83eaf2e
+hash: sha256:dadf8cb83624f82ac5182801fbfe8858391e02f7acb8eed6c48c1923756702bf
